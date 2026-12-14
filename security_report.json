@@ -1,0 +1,35 @@
+{
+    "tool": "Mini SentinelAI v1.0",
+    "analyzed_log": "auth_log.txt",
+    "total_events_parsed": 14,
+    "alert_threshold": 3,
+    "flagged_ip_count": 2,
+    "blocklist_matches": [
+        "203.0.113.42"
+    ],
+    "audit_hash_chain_3x": "cdf198bed5bdd5cfb77eddd7809519ef4e6e9ff7de13299d371d15da409279bb",
+    "detected_threats": [
+        {
+            "ip": "203.0.113.42",
+            "failed_attempts": 5,
+            "in_blocklist": true,
+            "severity": "CRITICAL",
+            "geo_intel": {
+                "country": "United States",
+                "isp": "TEST-NET-3",
+                "as": ""
+            }
+        },
+        {
+            "ip": "198.51.100.77",
+            "failed_attempts": 3,
+            "in_blocklist": false,
+            "severity": "HIGH",
+            "geo_intel": {
+                "country": "Romania",
+                "isp": "TEST-NET-2",
+                "as": ""
+            }
+        }
+    ]
+}
